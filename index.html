@@ -1,0 +1,398 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Starlink Satellite Internet</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #07111f;
+    color: white;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(120deg, #07111f, #17436b);
+    padding: 50px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 45px;
+    color: #58d7ef;
+}
+
+header p {
+    color: #ddd;
+    font-size: 18px;
+}
+
+nav {
+    background: #101f32;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #58d7ef;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+section {
+    padding: 45px 0;
+}
+
+h2 {
+    color: #58d7ef;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+p {
+    color: #cbd5e1;
+    margin-bottom: 15px;
+}
+
+img {
+    width: 100%;
+    border-radius: 12px;
+    margin: 15px 0;
+    max-height: 350px;
+    object-fit: cover;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #142941;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #29415d;
+}
+
+.card h3 {
+    color: #58d7ef;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 28px;
+    color: #ffc86b;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #40536a;
+    padding: 13px;
+    text-align: left;
+}
+
+th {
+    background: #17436b;
+}
+
+footer {
+    background: #101f32;
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>STARLINK SATELLITE INTERNET</h1>
+    <p>Internet from Space | Powered by SpaceX</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#working">How It Works</a>
+    <a href="#equipment">Equipment</a>
+    <a href="#plans">Plans</a>
+    <a href="#advantages">Advantages</a>
+</nav>
+
+<div class="container">
+
+<section id="about">
+    <h2>1. What is Starlink?</h2>
+
+    <p>
+    Starlink is a satellite internet service developed by SpaceX,
+    the aerospace company founded by Elon Musk.
+    </p>
+
+    <p>
+    It provides internet connectivity using thousands of satellites
+    orbiting the Earth in Low Earth Orbit (LEO).
+    </p>
+
+    <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1200"
+    alt="Earth from space">
+
+    <div class="cards">
+        <div class="card">
+            <h3>Satellite Internet</h3>
+            <p>Internet connectivity through satellites in space.</p>
+        </div>
+
+        <div class="card">
+            <h3>SpaceX Technology</h3>
+            <p>Developed and operated by SpaceX.</p>
+        </div>
+
+        <div class="card">
+            <h3>Global Connectivity</h3>
+            <p>Designed to connect remote and rural locations.</p>
+        </div>
+    </div>
+</section>
+
+<section id="working">
+    <h2>2. How Does Starlink Work?</h2>
+
+    <p>Starlink internet works in four main steps:</p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Step 1: Your Device</h3>
+            <p>Your laptop or mobile sends an internet request
+            through Wi-Fi.</p>
+        </div>
+
+        <div class="card">
+            <h3>Step 2: Satellite Dish</h3>
+            <p>The Starlink dish communicates with satellites
+            above the Earth.</p>
+        </div>
+
+        <div class="card">
+            <h3>Step 3: Satellites</h3>
+            <p>Satellites relay data through the Starlink network.</p>
+        </div>
+
+        <div class="card">
+            <h3>Step 4: Internet</h3>
+            <p>Ground infrastructure connects your request
+            to internet servers.</p>
+        </div>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200"
+    alt="Earth satellite network">
+</section>
+
+<section id="equipment">
+    <h2>3. Starlink Equipment</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1516849841032-87cbac4d88f7?w=700"
+            alt="Satellite dish">
+            <h3>Satellite Dish</h3>
+            <p>Receives and transmits signals to Starlink satellites.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1606904825846-647eb07f5be2?w=700"
+            alt="Router">
+            <h3>Wi-Fi Router</h3>
+            <p>Provides wireless internet to your devices.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700"
+            alt="Cables">
+            <h3>Cables and Power</h3>
+            <p>Connects the dish and router and supplies electricity.</p>
+        </div>
+    </div>
+</section>
+
+<section id="plans">
+    <h2>4. Starlink Recharge Plans in India</h2>
+
+    <p>
+    As of 2 December 2026, official commercial service,
+    Indian recharge prices and plan details have not been
+    announced.
+    </p>
+
+    <div class="card">
+        <h3>Residential Plan</h3>
+        <p class="price">Price Not Announced</p>
+        <p>Monthly home internet service.</p>
+    </div>
+
+    <br>
+
+    <div class="card">
+        <h3>Business Plan</h3>
+        <p class="price">Price Not Announced</p>
+        <p>Internet solutions for businesses.</p>
+    </div>
+
+    <br>
+
+    <div class="card">
+        <h3>Hardware Kit</h3>
+        <p class="price">Price Not Announced</p>
+        <p>Satellite dish, router and required accessories.</p>
+    </div>
+
+    <p>
+    Note: Do not treat online price estimates as official.
+    Check the Starlink website for India availability.
+    </p>
+
+    <a href="https://www.starlink.com/" target="_blank">
+        Visit Official Starlink Website
+    </a>
+</section>
+
+<section id="advantages">
+    <h2>5. Advantages of Starlink</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Remote Connectivity</h3>
+            <p>Can provide internet in remote areas.</p>
+        </div>
+
+        <div class="card">
+            <h3>No Fibre Required</h3>
+            <p>Does not require a fibre cable directly to every home.</p>
+        </div>
+
+        <div class="card">
+            <h3>Low Earth Orbit</h3>
+            <p>Can provide lower latency than traditional
+            geostationary satellite internet.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>6. Disadvantages of Starlink</h2>
+
+    <ul>
+        <li>Equipment can be expensive.</li>
+        <li>Needs a clear view of the sky.</li>
+        <li>Weather can sometimes affect performance.</li>
+        <li>Requires electricity.</li>
+        <li>Availability depends on local government approvals.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>7. Starlink vs Traditional Broadband</h2>
+
+    <table>
+        <tr>
+            <th>Feature</th>
+            <th>Starlink</th>
+            <th>Broadband</th>
+        </tr>
+
+        <tr>
+            <td>Technology</td>
+            <td>Satellite</td>
+            <td>Fibre / Cable</td>
+        </tr>
+
+        <tr>
+            <td>Installation</td>
+            <td>Satellite dish</td>
+            <td>Wired connection</td>
+        </tr>
+
+        <tr>
+            <td>Remote Areas</td>
+            <td>Useful where available</td>
+            <td>Depends on infrastructure</td>
+        </tr>
+
+        <tr>
+            <td>Weather</td>
+            <td>Can affect signal</td>
+            <td>Usually less affected</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>8. Conclusion</h2>
+
+    <p>
+    Starlink is an innovative satellite internet technology
+    that connects people using satellites in Low Earth Orbit.
+    It can help bring internet access to remote locations
+    where traditional broadband is difficult to deploy.
+    </p>
+
+    <p>
+    It is an important example of how cloud-connected services,
+    networking and space technology are changing the internet.
+    </p>
+</section>
+
+</div>
+
+<footer>
+    <p>STARLINK SATELLITE INTERNET EXPLAINED</p>
+    <p>Educational HTML Project | Created for Learning</p>
+    <p>Official Website:
+        <a href="https://www.starlink.com/">Starlink.com</a>
+    </p>
+</footer>
+
+</body>
+</html>
+
